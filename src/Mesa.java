@@ -9,8 +9,8 @@ public class Mesa {
     private Filosofo[] filosofos;
 
     public Mesa(){
-        garfos = new Semaphore[5];
-        filosofos = new Filosofo[5];
+        garfos = new Semaphore[numeroFilosofos];
+        filosofos = new Filosofo[numeroFilosofos];
 
         for(int i = 0 ; i < numeroFilosofos ; i++){
             garfos[i] = new Semaphore(1);
